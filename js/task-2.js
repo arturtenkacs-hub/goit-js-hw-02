@@ -1,5 +1,6 @@
 function formatMessage(message, maxLength) {
-    if (message.length <= maxLength) {
+    const mes = message.length;
+    if (mes <= maxLength) {
         return message;
     }
     else {
